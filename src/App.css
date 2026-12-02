@@ -1,0 +1,51 @@
+/* Main Application Layout */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Main Content */
+
+main {
+  min-width: 0;
+}
+
+/* Responsive Images */
+
+img {
+  max-width: 100%;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  main {
+    overflow-x: hidden;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+}
